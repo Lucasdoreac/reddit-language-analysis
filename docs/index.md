@@ -5,14 +5,12 @@ nav_order: 1
 ---
 
 # Análise de Linguagem no Reddit
-{: .fs-9 }
 
 Como comunidades online codificam discurso de ódio em palavras que parecem inofensivas — e como detectar isso com Processamento de Linguagem Natural.
-{: .fs-6 .fw-300 }
+{: .lead }
 
-[Metodologia](./methodology){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Detalhes Técnicos](./technical_details){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[Ver no GitHub](https://github.com/Lucasdoreac/reddit-language-analysis){: .btn .fs-5 .mb-4 .mb-md-0 }
+[Ler a metodologia](./methodology) [Vetores de ofuscação](./vetores) [Código no GitHub](https://github.com/Lucasdoreac/reddit-language-analysis)
+{: .acoes }
 
 ---
 
@@ -56,6 +54,7 @@ adaptada a outras plataformas e outros idiomas.
 | Página | O que contém |
 |:---|:---|
 | [Metodologia](./methodology) | Contexto, motivação e a abordagem completa de análise |
+| [Vetores de ofuscação](./vetores) | Como o discurso codificado escapa da moderação e o que a pesquisa sabe sobre detectá-lo |
 | [Detalhes Técnicos](./technical_details) | Documentação do código, dependências e execução |
 
 ## Estrutura do repositório

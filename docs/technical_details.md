@@ -180,10 +180,11 @@ docs/
 ### Configuração Jekyll
 
 ```yaml
-# _config.yml
-theme: jekyll-theme-minimal
-title: Análise de Linguagem no Reddit
-description: Projeto de análise de padrões linguísticos
+# _config.yml: layout próprio em _layouts/default.html, sem tema remoto
+title: "Análise de Linguagem no Reddit"
+baseurl: "/reddit-language-analysis"
+plugins:
+  - jekyll-seo-tag
 ```
 
 ## Notas de Implementação

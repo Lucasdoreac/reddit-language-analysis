@@ -7,7 +7,7 @@ nav_order: 3
 # Vetores de ofuscação
 
 Como discurso codificado escapa da moderação automática — e o que a pesquisa já sabe sobre detectá-lo.
-{: .fs-6 .fw-300 }
+{: .lead }
 
 ---
 

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <p class="selo"><a href="{{ '/' | relative_url }}">Análise de Linguagem <span class="duplo">no Reddit</span></a></p>
+    <nav aria-label="Páginas do projeto">
+      <ul>
+        {%- assign paginas = site.pages | where_exp: "p", "p.nav_order" | sort: "nav_order" -%}
+        {%- for p in paginas %}
+        <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>
+        {%- endfor %}
+        <li><a href="{{ site.repositorio }}">Código no GitHub</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="conteudo" class="texto">
+    {{ content }}
+  </main>
+
+  <footer class="rodape">
+    <p>Pesquisa aberta, distribuída sob <a href="{{ site.repositorio }}/blob/main/LICENSE">licença MIT</a>.
+      Críticas metodológicas pelas <a href="{{ site.repositorio }}/issues">issues</a>.</p>
+    <p>Parte do acervo de <a href="https://lucasdoreac.github.io/">Lucas Dórea Cardoso</a>.</p>
+  </footer>
+</body>
+</html>

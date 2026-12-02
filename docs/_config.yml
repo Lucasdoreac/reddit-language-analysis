@@ -1,32 +1,26 @@
 title: "Análise de Linguagem no Reddit"
 description: "Como comunidades online codificam discurso de ódio em palavras que parecem inofensivas — e como detectar isso com Processamento de Linguagem Natural."
-remote_theme: just-the-docs/just-the-docs
-color_scheme: light
+lang: pt_BR
+url: "https://lucasdoreac.github.io"
+baseurl: "/reddit-language-analysis"
+repositorio: "https://github.com/Lucasdoreac/reddit-language-analysis"
 
-# Configurações do Just the Docs
-search_enabled: true
-heading_anchors: true
+# Layout próprio em _layouts/default.html, na linguagem visual da home (lucasdoreac.github.io).
+# Sem tema remoto: o site é pequeno (quatro páginas) e a navegação sai do nav_order de cada página.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+highlighter: rouge
+plugins:
+  - jekyll-seo-tag
 
-# Links do footer
-footer_content: "Copyright &copy; 2025 Reddit Language Analysis Project. Distributed under an MIT license."
-
-# Links auxiliares
-aux_links:
-  "Ver no GitHub":
-    - "https://github.com/Lucasdoreac/reddit-language-analysis"
-
-# Configurações de navegação
-nav_external_links:
-  - title: GitHub Repository
-    url: https://github.com/Lucasdoreac/reddit-language-analysis
-    hide_icon: false
-    opens_in_new_tab: true
-
-# Cartão de compartilhamento (jekyll-seo-tag do tema): toda página usa og.png como imagem.
+# Cartão de compartilhamento (jekyll-seo-tag): toda página usa og.png como imagem.
 defaults:
   - scope:
       path: ""
     values:
+      layout: default
       image:
         path: /og.png
         width: 1200
@@ -34,3 +28,6 @@ defaults:
         alt: "Cartão: Análise de Linguagem no Reddit"
 twitter:
   card: summary_large_image
+
+exclude:
+  - assets/js/visualizations.js
