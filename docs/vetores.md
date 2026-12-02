@@ -38,6 +38,7 @@ problema não é encontrar a palavra — é decidir, no contexto, qual dos dois 
 Isso torna a tarefa um problema de **desambiguação de sentido**, não de filtro por lista.
 
 ### Por que lista de palavras não funciona
+{: #por-que-lista-de-palavras-nao-funciona }
 
 Três razões, todas documentadas:
 
