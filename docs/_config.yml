@@ -1,5 +1,5 @@
 title: "Análise de Linguagem no Reddit"
-description: "Projeto de análise de padrões linguísticos e tendências"
+description: "Como comunidades online codificam discurso de ódio em palavras que parecem inofensivas — e como detectar isso com Processamento de Linguagem Natural."
 remote_theme: just-the-docs/just-the-docs
 color_scheme: light
 
@@ -21,3 +21,16 @@ nav_external_links:
     url: https://github.com/Lucasdoreac/reddit-language-analysis
     hide_icon: false
     opens_in_new_tab: true
+
+# Cartão de compartilhamento (jekyll-seo-tag do tema): toda página usa og.png como imagem.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /og.png
+        width: 1200
+        height: 630
+        alt: "Cartão: Análise de Linguagem no Reddit"
+twitter:
+  card: summary_large_image
