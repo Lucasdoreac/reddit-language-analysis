@@ -21,11 +21,25 @@ max_daily_jobs = 3
 python = "uv"
 build_system = "pending"
 containers = "pending"
-system_packages = "pending"
+system_packages = "host-tools"
 
 [gates]
-commands = []
+commands = ["python3 -m unittest discover -s tests -t . -v"]
+mem = "128M"
 publish_ci_status = false
+
+[gates.preflight]
+commands = ["python3 -m unittest tests.test_adoption_config -v"]
+timeout_seconds = 90
+
+[gates.pr]
+python = "python3"
+merge = ["gh", "pr", "merge", "{pr}", "--squash"]
+timeout_seconds = 900
+
+[gates.review]
+# Medido no mesmo Mac para os revisores Codex/Claude; budget vigente do harness é 1024M.
+mem = "1024M"
 
 [execution]
 adapter = "pending"
